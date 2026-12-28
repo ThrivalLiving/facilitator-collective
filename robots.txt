@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alignedfacilitatorcollective.com.au/sitemap.xml
